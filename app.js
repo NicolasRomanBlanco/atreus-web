@@ -11,10 +11,10 @@ const I18N={
   cst_ic_p:"Cambia el icono de tu pantalla de inicio. Cl&aacute;sico viene gratis, seis m&aacute;s se desbloquean con Pro.",
   ic_classic:"Cl&aacute;sico",free_tag:"Gratis",
   cst_ac_h:"Color de acento",some_free:"Algunos gratis",
-  cst_ac_n:"Cuatro acentos gratis. El resto, y todos los temas de abajo, con Pro.",
+  cst_ac_n:"Cuatro acentos gratis. Los otros siete, y los cinco temas de pago de abajo, con Pro.",
   cst_th_h:"Tema",some_free2:"Algunos gratis",
-  th_dark:"Oscuro",th_light:"Claro",th_mid:"Medianoche",th_graph:"Grafito",th_sepia:"Sepia",
-  cst_th_n:"Oscuro y Claro son gratis. Medianoche, Grafito y Sepia son Pro.",
+  th_dark:"Oscuro",th_light:"Claro",th_mist:"Niebla",th_mid:"Medianoche",th_graph:"Grafito",th_sepia:"Sepia",th_forest:"Bosque",th_plum:"Ciruela",
+  cst_th_n:"Oscuro, Claro y Niebla son gratis. Medianoche, Grafito, Sepia, Bosque y Ciruela son Pro.",
   cta_eye:"Desbloquea todo",
   cta_h:"Una suscripci&oacute;n. Cada escudo, cada icono, cada color.",
   cta_p:"Y encima toda la capa de IA, el marco de perfil dorado y las tarjetas premium. Lo gratis sigue siendo gratis de verdad. Pro es donde Atreus sube el volumen.",
@@ -109,9 +109,14 @@ const SKINS = {
   midnight: {'--ink':'#070b14','--panel':'#0e1424','--panel-2':'#131b2e','--panel-3':'#1a2338','--line':'rgba(255,255,255,.08)','--line-2':'rgba(255,255,255,.14)','--fg':'#ffffff','--fg-dim':'#a9b2c7','--fg-mute':'#7e879c'},
   graphite: {'--ink':'#14110e','--panel':'#1e1a16','--panel-2':'#24201b','--panel-3':'#2b261f','--line':'rgba(255,255,255,.07)','--line-2':'rgba(255,255,255,.13)','--fg':'#fbf7f0','--fg-dim':'#b4aba0','--fg-mute':'#8c8478'},
   sepia:    {'--ink':'#f3ebdd','--panel':'#fbf5ea','--panel-2':'#fbf5ea','--panel-3':'#ebe0ce','--line':'rgba(60,40,10,.12)','--line-2':'rgba(60,40,10,.20)','--fg':'#2a2016','--fg-dim':'#6b5d49','--fg-mute':'#938674'},
+  mist:     {'--ink':'#e9eef6','--panel':'#ffffff','--panel-2':'#ffffff','--panel-3':'#dce4f0','--line':'rgba(23,42,77,.10)','--line-2':'rgba(23,42,77,.18)','--fg':'#0f1926','--fg-dim':'#55637a','--fg-mute':'#808da3'},
+  forest:   {'--ink':'#050f0a','--panel':'#0f1d16','--panel-2':'#16261d','--panel-3':'#1d3126','--line':'rgba(255,255,255,.08)','--line-2':'rgba(255,255,255,.14)','--fg':'#f1faf4','--fg-dim':'#a3bcad','--fg-mute':'#7b9284'},
+  plum:     {'--ink':'#0d0714','--panel':'#191022','--panel-2':'#20152b','--panel-3':'#281b35','--line':'rgba(255,255,255,.08)','--line-2':'rgba(255,255,255,.14)','--fg':'#f7f2fb','--fg-dim':'#b6a6c6','--fg-mute':'#8b7c9b'},
 };
-const SKIN_ORDER = ['dark','light','midnight','graphite','sepia'];
-const LIGHT_SKINS = ['light','sepia'];
+/* El orden es POSICIONAL: `thms[i]` ↔ `SKIN_ORDER[i]`, así que tiene que seguir al pie de
+   la letra el de `.theme-grid` en el HTML (y el de THEME_PALETTES en la app). */
+const SKIN_ORDER = ['dark','light','mist','midnight','graphite','sepia','forest','plum'];
+const LIGHT_SKINS = ['light','mist','sepia'];
 const root = document.documentElement;
 
 /* El check vive DENTRO del punto elegido, así que al cambiar de punto hay que
