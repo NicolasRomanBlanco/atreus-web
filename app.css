@@ -84,7 +84,12 @@
      con borde a trazos. Se van con el, el 2026-09-03: la app salio en la App Store y los dos
      botones son ya iguales, que es lo correcto cuando las dos tiendas estan al mismo nivel. */
   .pb-pair{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-  @media(max-width:820px){.nav-links{display:none}.playbtn.nav-cta{display:none}}
+  /* En la barra caben los dos botones de tienda, pero solo a lo ancho: se acortan un punto y,
+     cuando el ancho aprieta, pierden primero el "Get it on" y luego los enlaces de seccion. */
+  .playbtn.nav-cta{padding:9px 14px;font-size:14px}
+  @media(max-width:1200px){.playbtn.nav-cta{padding:9px 12px}.playbtn.nav-cta small{display:none}}
+  @media(max-width:1000px){.nav-links{display:none}}
+  @media(max-width:820px){.playbtn.nav-cta{display:none}}
 
   /* ---------- hero ---------- */
   .hero{position:relative;padding:76px 0 40px}
