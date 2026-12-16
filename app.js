@@ -1,181 +1,167 @@
-const I18N={
- es:{
-  nav_style:"Estilo",
-  cst_eye:"Haz tuya la app",
-  cst_h:"Luce tu fuerza.",cst_h2:"Tu icono, tus colores, tu escudo.",
-  cst_p:"Atreus viene en negro y ne&oacute;n de f&aacute;brica. Pro la vuelve tuya: un icono de inicio que no lleva nadie m&aacute;s, los escudos de rango Elite y una baraja entera de temas y acentos.",
-  cst_cr_h:"Escudos de rango Elite",pill_pro:"Pro",
-  cst_cr_p:"Seis rangos, seis escudos. Ganas el rango sobre tu peso corporal y luego luces el set Elite en tu perfil, tu feed y la clasificaci&oacute;n.",
-  tier1:"Rango I",tier2:"Rango II",tier3:"Rango III",tier4:"Rango IV",tier5:"Rango V",tier6:"Rango VI",
-  cst_ic_h:"Iconos de app",pill_pro2:"Pro",
-  cst_ic_p:"Cambia el icono de tu pantalla de inicio. Cl&aacute;sico viene gratis, seis m&aacute;s se desbloquean con Pro.",
-  ic_classic:"Cl&aacute;sico",free_tag:"Gratis",
-  cst_ac_h:"Color de acento",some_free:"Algunos gratis",
-  cst_ac_n:"Cuatro acentos gratis. Los otros siete, y los cinco temas de pago de abajo, con Pro.",
-  cst_th_h:"Tema",some_free2:"Algunos gratis",
-  th_dark:"Oscuro",th_light:"Claro",th_mist:"Niebla",th_mid:"Medianoche",th_graph:"Grafito",th_sepia:"Sepia",th_forest:"Bosque",th_plum:"Ciruela",
-  cst_th_n:"Oscuro, Claro y Niebla son gratis. Medianoche, Grafito, Sepia, Bosque y Ciruela son Pro.",
-  cta_eye:"Desbloquea todo",
-  cta_h:"Una suscripci&oacute;n. Cada escudo, cada icono, cada color.",
-  cta_p:"Y encima toda la capa de IA, el marco de perfil dorado y las tarjetas premium. Lo gratis sigue siendo gratis de verdad. Pro es donde Atreus sube el volumen.",
-  nav_train:"Entrena",nav_plan:"Plan",nav_progress:"Progreso",nav_pro:"Pro",nav_privacy:"Privacidad",
-  get_on:"Disponible en",foot_play:"Desc&aacute;rgala en Google Play",foot_appstore:"Desc&aacute;rgala en la App Store",
-  hero_eyebrow:"Diario de entrenamiento &middot; Fuerza e Hipertrofia",
-  hero_h1a:"Registra tu",hero_h1b:"entreno.",hero_h1c:"Domina tu progreso.",
-  hero_sub:"Apunta cada serie en dos toques y deja que la app se encargue de la aritm&eacute;tica, la progresi&oacute;n y la memoria.",
-  free_a:"Gratis.",free_b:"Pro es opcional.",
-  st_ex:"Ejercicios con gu&iacute;a",st_prog:"Programas listos",st_rank:"Rangos de fuerza",st_off:"Sin conexi&oacute;n",st_units:"Tus unidades",
-  train_eye:"Pensado para el gimnasio",train_h:"Dos toques<br>por serie. Ya est&aacute;.",
-  tr1k:"Peso, reps y esfuerzo en una fila.",tr1d:"RIR o RPE, t&uacute; eliges. Ve lo que hiciste la &uacute;ltima vez sin salir de la sesi&oacute;n.",
-  tr2k:"Calentamiento, drop sets, rest-pause, superseries.",tr2d:"Todos los tipos de serie que usa quien va en serio, registrados limpio.",
-  tr3k:"Temporizador, calculadora de discos, cambios al momento.",tr3d:"Calentamiento sugerido y cambio de ejercicio cuando la m&aacute;quina est&aacute; ocupada.",
-  tr4k:"Cinco modos, cada uno pide solo lo suyo.",tr4d:"Fuerza, peso corporal, asistido, isom&eacute;trico y cardio. Y notas por ejercicio para el agujero del asiento que siempre olvidas.",
-  plan_eye:"Un plan que se adapta a ti",plan_h:"El bloque<br>lee tus datos.",
-  plan_p:"Bloques de fuerza o hipertrofia, con semanas de acumulaci&oacute;n, intensificaci&oacute;n y descarga, y pesos que se mueven con tu rendimiento.",
-  pl1k:"Peso y reps sugeridos para cada serie.",pl1d:"Seg&uacute;n tu rendimiento previo y el esfuerzo que declaraste, no una plantilla fija.",
-  pl2k:"Check-in de disponibilidad.",pl2d:"Cu&eacute;ntale c&oacute;mo dormiste y la sesi&oacute;n se ajusta sola.",
-  pl3k:"Salta un d&iacute;a sin ensuciar tu historial.",pl3d:"O quita el plan del todo: el modo libre rota tus rutinas sin nada encima.",
-  pl_c1:"11 programas listos",pl_c2:"3, 4 y 5 d&iacute;as / semana",pl_c3:"Fuerza e hipertrofia",pl_c4:"Semanas de descarga",
-  prog_eye:"Progreso que se mide",prog_h:"N&uacute;meros que<br>dicen la verdad.",
-  prog_p:"1RM estimado, r&eacute;cords por rango de reps y detecci&oacute;n autom&aacute;tica de PR, con anal&iacute;ticas por ejercicio, por m&uacute;sculo y globales.",
-  pg_c1l:"M&aacute;ximo estimado",pg_c1p:"Sobre la mejor serie de cada sesi&oacute;n, por rango de reps.",
-  pg_c2l:"Detecci&oacute;n autom&aacute;tica",pg_c2p:"La app marca el r&eacute;cord en el momento en que lo consigues.",
-  pg_c3l:"Semanal por m&uacute;sculo",pg_c3p:"Contra su rango productivo, con tonelaje y calor&iacute;as estimadas.",
-  pg_c4l:"Compara bloques",pg_c4p:"Pon dos bloques lado a lado y mira qu&eacute; cambi&oacute; de verdad.",
-  gd_eye:"167 ejercicios, cada uno con gu&iacute;a",gd_h:"Domina el gesto,<br>no solo la carga.",
-  gd_p:"Cada ejercicio trae su gu&iacute;a completa, y un glosario para cuando alguien suelta &ldquo;serie efectiva&rdquo; o &ldquo;progresi&oacute;n doble&rdquo;.",
-  gd_c1:"M&uacute;sculos implicados",gd_c2:"Biomec&aacute;nica",gd_c3:"Colocaci&oacute;n y ejecuci&oacute;n",gd_c4:"Agarre",gd_c5:"Errores frecuentes",gd_c6:"Respiraci&oacute;n y tempo",
-  gd_car:"Cardio en la misma sesi&oacute;n:",gd_car2:"cinta, bici, remo, escaladora o comba, junto a tu fuerza.",
-  rk_eye:"Entrena acompa&ntilde;ado",rk_h:"Un rango que se gana<br>sobre tu peso corporal.",
-  rk_p:"Seis rangos de fuerza, calculados sobre tu peso corporal, la misma escala honesta para todos. Amigos, clasificaci&oacute;n entre tu c&iacute;rculo, logros y feed de actividad.",
-  rk_c1:"Comparte rutinas por enlace",rk_c2:"Cat&aacute;logo de la comunidad",rk_c3:"Avatar y feed",
-  rk_r5:"Avanzado",rk_r3:"Intermedio",rk_r2:"Novato",rk_r1:"Sin entrenar",rk_note:"Calculado por grupo muscular y global.",
-  pro_eye:"Atreus Pro &middot; opcional",pro_h:"suma la capa de IA.",
-  pro_p:"Lo importante sigue gratis: registro, historial, bloques, anal&iacute;ticas, sincronizaci&oacute;n, amigos, rangos y ejercicios personalizados ilimitados. Pro es la inteligencia encima.",
-  pf1h:"Importa cualquier rutina",pf1p:"Pega el texto o hazle una foto, tu libreta, una captura, la hoja de tu coach, y la IA la monta por ti.",
-  pf2h:"Entrenador IA",pf2p:"Una lectura de tu progreso y un chat para tus dudas, m&aacute;s un bloque entero a partir de tu material y tu tiempo.",
-  pf3h:"Sustituto al momento",pf3p:"Cambia un ejercicio sobre la marcha cuando la m&aacute;quina est&aacute; ocupada o algo molesta.",
-  pf4h:"Vigilante de entrenamiento",pf4p:"Te avisa solo si un ejercicio se estanca o un m&uacute;sculo se sale de rango.",
-  pf5h:"Informe autom&aacute;tico",pf5p:"Un informe escrito al cerrar cada bloque, y metas con proyecci&oacute;n.",
-  pf6h:"Comparador de fotos y temas",pf6p:"Antes/despu&eacute;s con superposici&oacute;n, tarjetas premium, colores, iconos exclusivos y marco dorado.",
-  pro_price_b:"Suscripci&oacute;n mensual.",pro_price:"Se renueva autom&aacute;ticamente, se cancela cuando quieras desde tu tienda.",
-  pv_eye:"Tus datos, en tu m&oacute;vil",pv_h:"Tuyos. Locales. Portables.",
-  pv1h:"Funciona sin conexi&oacute;n",pv1p:"Todo se guarda en el tel&eacute;fono y se sincroniza cuando hay red.",
-  pv2h:"Copia y restauraci&oacute;n",pv2p:"Copia en la nube, restauraci&oacute;n y exportaci&oacute;n a CSV cuando quieras salir.",
-  pv3h:"&iquest;Vienes de otra app?",pv3p:"Importa tu historial desde un CSV de Strong, Hevy o FitNotes.",
-  pv4h:"Widget y sincronizaci&oacute;n con salud",pv4p:"Widget de inicio, y sincronizaci&oacute;n con Health Connect en Android o con Salud de Apple en iOS.",
-  pv5h:"Seguimiento corporal",pv5p:"Peso, medidas de cinta y fotos de progreso. Tus fotos se quedan en el m&oacute;vil.",
-  pv6h:"Espa&ntilde;ol e ingl&eacute;s",pv6p:"Los dos idiomas, kg o lb, cm o in.",
-  pv_lock:"Tu peso corporal y tu sexo nunca salen del dispositivo.",
-  fin_h1:"Empieza tu",fin_h2:"diario.",fin_p:"Gratis para empezar. El registro es tuyo, en tu m&oacute;vil, desde la primera serie.",
-  foot_tag:"El diario de entrenamiento para quien va al gimnasio en serio.",
-  foot_pp:"Pol&iacute;tica de privacidad",foot_tc:"T&eacute;rminos y condiciones",foot_del:"Eliminar cuenta",
-  disc:"Atreus ofrece orientaci&oacute;n de entrenamiento, no consejo m&eacute;dico. Consulta a un profesional antes de empezar un programa."
- }
-};
-let EN={};
-function cacheEN(){document.querySelectorAll('[data-i18n]').forEach(el=>{EN[el.getAttribute('data-i18n')]=el.innerHTML});}
-function apply(lang){
-  const dict = lang==='es'?I18N.es:EN;
-  document.querySelectorAll('[data-i18n]').forEach(el=>{
-    const k=el.getAttribute('data-i18n');
-    if(dict[k]!==undefined) el.innerHTML=dict[k];
-  });
-  document.querySelectorAll('img[data-es]').forEach(function(im){im.src=(lang==='es')?im.dataset.es:im.dataset.en;});
-  document.documentElement.lang=lang;
-  document.getElementById('lang-en').classList.toggle('on',lang==='en');
-  document.getElementById('lang-es').classList.toggle('on',lang==='es');
-}
-function setLang(lang){
-  apply(lang);
-  try{localStorage.setItem('atreus_lang',lang);}catch(e){}
-}
-cacheEN();
-document.querySelectorAll('img[data-es]').forEach(function(im){im.dataset.en=im.getAttribute('src');});
-(function(){let l='en';try{l=localStorage.getItem('atreus_lang')||'en';}catch(e){} if(l==='es')setLang('es');})();
+/* Atreus · web. Idioma, vídeos y el selector de tema y acento. */
 
-/* scroll reveal */
-const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* ---- Textos en español. El inglés es el propio HTML (se guarda al cargar). ---- */
+const ES = {
+  nav_train: "Entrenar", nav_plan: "El bloque", nav_progress: "Progreso", nav_get: "Descargar",
+  hero_eye: "Diario de entrenamiento de fuerza e hipertrofia",
+  hero_h1a: "Tú levantas.", hero_h1b: "Atreus lleva la cuenta.",
+  hero_sub: "Apunta cada serie en dos toques. Atreus recuerda lo que hiciste la última vez, te propone el siguiente peso y te enseña si el bloque está funcionando.",
+  get_on: "Disponible en", dl_on: "Descárgala en la",
+  free: "Gratis. Pro es opcional.",
+  f_ex: "ejercicios con guía de técnica", f_prog: "programas listos para usar", f_off: "Funciona sin conexión", f_units: "kg o lb", f_lang: "Español e inglés",
 
-/* ---- Vista previa en vivo del acento y del tema -----------------------------
-   Los selectores de la sección de personalización dejan de ser una foto: al
-   tocarlos repintan la página entera. Funciona porque todo el color vive en
-   variables CSS de :root, así que basta con sobreescribirlas ahí.
-   Las paletas son las REALES de la app (src/lib/theme.ts), no aproximaciones. */
-const SKINS = {
-  dark:     {'--ink':'#000000','--panel':'#0b0c0d','--panel-2':'#131517','--panel-3':'#1a1d1f','--line':'rgba(255,255,255,.09)','--line-2':'rgba(255,255,255,.14)','--fg':'#f2f4f1','--fg-dim':'#8c938c','--fg-mute':'#5c635d'},
-  light:    {'--ink':'#f2f2f7','--panel':'#ffffff','--panel-2':'#ffffff','--panel-3':'#ededf2','--line':'rgba(0,0,0,.10)','--line-2':'rgba(0,0,0,.18)','--fg':'#14171a','--fg-dim':'#5b6166','--fg-mute':'#8a9096'},
-  midnight: {'--ink':'#070b14','--panel':'#0e1424','--panel-2':'#131b2e','--panel-3':'#1a2338','--line':'rgba(255,255,255,.08)','--line-2':'rgba(255,255,255,.14)','--fg':'#ffffff','--fg-dim':'#a9b2c7','--fg-mute':'#7e879c'},
-  graphite: {'--ink':'#14110e','--panel':'#1e1a16','--panel-2':'#24201b','--panel-3':'#2b261f','--line':'rgba(255,255,255,.07)','--line-2':'rgba(255,255,255,.13)','--fg':'#fbf7f0','--fg-dim':'#b4aba0','--fg-mute':'#8c8478'},
-  sepia:    {'--ink':'#f3ebdd','--panel':'#fbf5ea','--panel-2':'#fbf5ea','--panel-3':'#ebe0ce','--line':'rgba(60,40,10,.12)','--line-2':'rgba(60,40,10,.20)','--fg':'#2a2016','--fg-dim':'#6b5d49','--fg-mute':'#938674'},
-  mist:     {'--ink':'#e9eef6','--panel':'#ffffff','--panel-2':'#ffffff','--panel-3':'#dce4f0','--line':'rgba(23,42,77,.10)','--line-2':'rgba(23,42,77,.18)','--fg':'#0f1926','--fg-dim':'#55637a','--fg-mute':'#808da3'},
-  forest:   {'--ink':'#050f0a','--panel':'#0f1d16','--panel-2':'#16261d','--panel-3':'#1d3126','--line':'rgba(255,255,255,.08)','--line-2':'rgba(255,255,255,.14)','--fg':'#f1faf4','--fg-dim':'#a3bcad','--fg-mute':'#7b9284'},
-  plum:     {'--ink':'#0d0714','--panel':'#191022','--panel-2':'#20152b','--panel-3':'#281b35','--line':'rgba(255,255,255,.08)','--line-2':'rgba(255,255,255,.14)','--fg':'#f7f2fb','--fg-dim':'#b6a6c6','--fg-mute':'#8b7c9b'},
+  c1_eye: "En el gimnasio", c1_h: "Dos toques por serie.",
+  c1_p: "Peso, repeticiones y esfuerzo en una sola fila, con lo que hiciste la sesión anterior al lado. El temporizador de descanso, la calculadora de discos y las series de calentamiento están en la misma pantalla.",
+  c1_1k: "Todos los tipos de serie.", c1_1: "Calentamiento, drop sets, rest-pause y superseries.",
+  c1_2k: "Cinco modos de registro.", c1_2: "Con peso, peso corporal, asistido, isométrico y cardio. Cada uno pide solo lo que necesita.",
+  c1_3k: "RIR o RPE.", c1_3: "Tú eliges cómo medir el esfuerzo.",
+  c1_4k: "Notas por ejercicio.", c1_4: "Para la altura del asiento que siempre se te olvida.",
+
+  c2_eye: "El bloque", c2_h: "Un plan que lee tus números.",
+  c2_p: "Bloques de fuerza o de hipertrofia con semanas de carga, intensificación y descarga. Cada serie llega con un peso y un rango de repeticiones sugeridos, según tus últimas sesiones y el esfuerzo que marcaste.",
+  c2_1k: "Check-in diario.", c2_1: "Dile cómo has dormido y cómo tienes las agujetas. La sesión se ajusta.",
+  c2_2k: "Salta un día.", c2_2: "Tu historial y tus estadísticas no se ensucian.",
+  c2_3k: "11 programas.", c2_3: "Para 3, 4 o 5 días a la semana.",
+  c2_4k: "O sin plan.", c2_4: "El modo libre va rotando tus propias rutinas.",
+
+  c3_eye: "Progreso", c3_h: "¿Ha funcionado el bloque? Mira los números.",
+  c3_p: "Al cerrar un bloque, Atreus compara tus mejores series con las de partida. Te enseña los récords que has batido y el volumen semanal de cada músculo.",
+  c3_1k: "1RM estimado", c3_1: "de cada ejercicio, a partir de tu mejor serie de cada sesión.",
+  c3_2k: "Récords por rango de repeticiones,", c3_2: "marcados en el momento en que los consigues.",
+  c3_3k: "Series semanales por músculo,", c3_3: "comparadas con el rango en el que crece.",
+  c3_4k: "Compara dos bloques", c3_4: "uno al lado del otro.",
+
+  c4_eye: "Técnica", c4_h: "Aprende el gesto, no solo la carga.",
+  c4_p: "Los 167 ejercicios traen su guía: músculos implicados, colocación, ejecución, agarre, respiración y errores frecuentes. Y un glosario para cuando alguien en el gimnasio dice «serie efectiva».",
+
+  c5_eye: "Comunidad", c5_h: "Un rango de fuerza según tu peso corporal.",
+  c5_p: "Seis rangos por grupo muscular y uno global, con la misma escala para todos. Añade amigos, compara rangos con tu círculo y comparte rutinas con un enlace.",
+
+  pro_h: "Lo básico es gratis. Pro añade el Coach IA.",
+  pro_p: "El registro, el historial, los bloques, las analíticas, la sincronización, los amigos y los rangos son gratis, con ejercicios personalizados sin límite. Pro es para quien quiere una segunda opinión sobre su entrenamiento.",
+  p1k: "Coach IA", p1: "Lee tu progreso, responde tus dudas en un chat y te diseña un bloque entero según tu material y tu tiempo.",
+  p2k: "Analizar este ejercicio", p2: "Una valoración por escrito de un ejercicio concreto: cómo va y qué cambiar.",
+  p3k: "Importa cualquier rutina", p3: "Pega el texto o hazle una foto a tu libreta o a la hoja de tu entrenador. Atreus monta la rutina.",
+  p4k: "Alertas de entrenamiento", p4: "Un aviso cuando un ejercicio se estanca o un músculo se sale de su rango.",
+  p5k: "Informe de bloque", p5: "Un resumen por escrito al cerrar cada bloque, y objetivos con proyección.",
+  p6k: "Cambio al momento", p6: "Un ejercicio alternativo cuando la máquina está ocupada o algo te molesta.",
+  pro_price: "Suscripción mensual. Se renueva sola y la puedes cancelar cuando quieras desde tu tienda de aplicaciones.",
+
+  cu_eye: "Tus colores", cu_h: "Hazla tuya.",
+  cu_p: "Elige un acento y un tema aquí abajo y la página cambia contigo. Son las mismas paletas de la app. Cuatro acentos y tres temas son gratis. El resto vienen con Pro, junto con siete iconos de app.",
+  cu_acc: "Acento", cu_th: "Tema",
+  th_dark: "Oscuro", th_light: "Claro", th_mist: "Niebla", th_mid: "Medianoche", th_graph: "Grafito", th_sepia: "Sepia", th_forest: "Bosque", th_plum: "Ciruela",
+
+  pv_eye: "Privacidad", pv_h: "Tus datos se quedan en tu móvil.",
+  pv1k: "Funciona sin conexión", pv1: "Todo se guarda en el teléfono y se sincroniza cuando hay conexión.",
+  pv2k: "Copia y exportación", pv2: "Copia en la nube, restauración y exportación a CSV para cuando quieras irte.",
+  pv3k: "¿Vienes de otra app?", pv3: "Importa tu historial desde un CSV de Strong, Hevy o FitNotes.",
+  pv4k: "Widget y apps de salud", pv4: "Widget en la pantalla de inicio, Health Connect en Android y Salud en iPhone.",
+  pv5k: "Seguimiento corporal", pv5: "Peso, medidas con cinta y fotos de progreso. Las fotos no salen de tu móvil.",
+  pv6k: "Peso corporal y sexo", pv6: "Se usan para calcular tu rango y se quedan en el dispositivo.",
+
+  fin_a: "Empieza en", fin_b: "tu próxima sesión.",
+  fin_p: "Gratis para empezar. Tu registro vive en tu móvil desde la primera serie.",
+  foot_pp: "Política de privacidad", foot_tc: "Términos y condiciones", foot_del: "Eliminar cuenta",
+  disc: "Atreus ofrece orientación de entrenamiento, no consejo médico. Consulta con un profesional antes de empezar un programa.",
+
+  // Textos alternativos de vídeos y capturas (aria-label y alt).
+  v_sesion: "Series de sentadilla apuntadas en Atreus: peso sugerido, un récord nuevo y el resto de series en dos toques",
+  v_informe: "Informe del bloque: 20 de 20 sesiones, la sentadilla sube un 17,4 % y los récords conseguidos",
+  v_guia: "Guía de la sentadilla trasera con barra: músculos, agarre, preparación, ejecución y errores comunes",
+  v_rango: "Rango de fuerza: Vigor en global y un rango para cada grupo muscular",
+  v_coach: "Analizar este ejercicio: el Coach IA repasa tu sentadilla y propone la próxima sesión",
+  v_apariencia: "Ajustes de apariencia de la app: cambio de color de acento y de tema",
+  a_train: "Tres series de sentadilla apuntadas; la primera, marcada como récord",
+  a_block: "Pantalla de entreno con el bloque activo y las sesiones de la semana",
 };
-/* El orden es POSICIONAL: `thms[i]` ↔ `SKIN_ORDER[i]`, así que tiene que seguir al pie de
-   la letra el de `.theme-grid` en el HTML (y el de THEME_PALETTES en la app). */
-const SKIN_ORDER = ['dark','light','mist','midnight','graphite','sepia','forest','plum'];
-const LIGHT_SKINS = ['light','mist','sepia'];
+
 const root = document.documentElement;
+const EN = {};
+document.querySelectorAll("[data-i18n]").forEach(el => { EN[el.dataset.i18n] = el.innerHTML; });
+document.querySelectorAll("img[data-es]").forEach(im => { im.dataset.en = im.getAttribute("src"); });
+// aria-label de los vídeos y alt de las capturas también cambian de idioma.
+const ATTRS = [["i18nLabel", "data-i18n-label", "aria-label"], ["i18nAlt", "data-i18n-alt", "alt"]];
+ATTRS.forEach(([k, sel, a]) => document.querySelectorAll(`[${sel}]`).forEach(el => { EN[el.dataset[k]] = el.getAttribute(a); }));
+let lang = "en";
 
-/* El check vive DENTRO del punto elegido, así que al cambiar de punto hay que
-   mudarlo; clonar dejaría dos. */
-function moveSel(list, el, keepChild){
-  list.forEach(function(x){
-    if(x===el) return;
-    x.classList.remove('sel');
-    if(keepChild){ const c=x.querySelector('svg:not(.plk)'); if(c) c.remove(); }
+function setLang(l, save) {
+  lang = l;
+  const dict = l === "es" ? ES : EN;
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const v = dict[el.dataset.i18n];
+    if (v !== undefined) el.innerHTML = v;
   });
-  el.classList.add('sel');
+  document.querySelectorAll("img[data-es]").forEach(im => { im.src = l === "es" ? im.dataset.es : im.dataset.en; });
+  ATTRS.forEach(([k, sel, a]) => document.querySelectorAll(`[${sel}]`).forEach(el => {
+    const v = dict[el.dataset[k]];
+    if (v !== undefined) el.setAttribute(a, v);
+  }));
+  root.lang = l;
+  document.getElementById("lang-en").classList.toggle("on", l === "en");
+  document.getElementById("lang-es").classList.toggle("on", l === "es");
+  document.querySelectorAll("video.clip").forEach(loadClip);
+  if (save) { try { localStorage.setItem("atreus_lang", l); } catch (e) {} }
 }
+document.getElementById("lang-en").addEventListener("click", () => setLang("en", true));
+document.getElementById("lang-es").addEventListener("click", () => setLang("es", true));
 
-const dots = [].slice.call(document.querySelectorAll('.dot-grid .dot'));
-const check = document.querySelector('.dot-grid .dot.sel svg:not(.plk)');
-dots.forEach(function(dot){
-  const c = (dot.style.getPropertyValue('--d')||'').trim();
-  if(!c) return;                       /* el arcoíris no es un color plano */
-  dot.style.cursor = 'pointer';
-  dot.setAttribute('role','button');
-  dot.setAttribute('tabindex','0');
-  function pick(){
-    root.style.setProperty('--green', c);
-    moveSel(dots, dot, true);
-    if(check && !dot.contains(check)) dot.appendChild(check);
-    try{ localStorage.setItem('atreus_accent', c); }catch(e){}
-  }
-  dot.addEventListener('click', pick);
-  dot.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); pick(); } });
-});
-
-const thms = [].slice.call(document.querySelectorAll('.theme-grid .thm'));
-thms.forEach(function(thm, i){
-  const id = SKIN_ORDER[i];
-  if(!id) return;
-  thm.style.cursor = 'pointer';
-  thm.setAttribute('role','button');
-  thm.setAttribute('tabindex','0');
-  function pick(){
-    applySkin(id);
-    moveSel(thms, thm, false);
-    try{ localStorage.setItem('atreus_skin', id); }catch(e){}
-  }
-  thm.addEventListener('click', pick);
-  thm.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); pick(); } });
-});
-
-function applySkin(id){
-  const skin = SKINS[id]; if(!skin) return;
-  for(const k in skin) root.style.setProperty(k, skin[k]);
-  /* La foto del héroe y los marcos de móvil son oscuros de fábrica: en tema claro
-     hay que bajarles la mano o el resto de la página parece de otra web. */
-  root.classList.toggle('lightskin', LIGHT_SKINS.indexOf(id) >= 0);
+/* ---- Vídeos: cada clip existe en los dos idiomas. Se cargan al acercarse a la pantalla y solo
+   se reproducen mientras se ven. Con "reducir movimiento" se quedan en el póster. ---- */
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+// En pantallas estrechas va la versión vertical (-m), con la letra de las notas más grande.
+const narrow = matchMedia("(max-width: 900px)");
+const clipFile = (v) => `video/${v.dataset.clip}-${lang}${narrow.matches ? "-m" : ""}`;
+function loadClip(v) {
+  const src = `${clipFile(v)}.mp4`;
+  v.poster = `${clipFile(v)}.webp`;
+  if (v.dataset.loaded && !v.src.endsWith(src)) { v.src = src; if (v.dataset.visible && !still) v.play().catch(() => {}); }
 }
+narrow.addEventListener("change", () => document.querySelectorAll("video.clip").forEach(loadClip));
+const vio = new IntersectionObserver(entries => {
+  entries.forEach(({ target: v, isIntersecting }) => {
+    v.dataset.visible = isIntersecting ? "1" : "";
+    if (isIntersecting) {
+      if (!v.dataset.loaded) { v.dataset.loaded = "1"; v.src = `${clipFile(v)}.mp4`; }
+      if (!still) v.play().catch(() => {});
+    } else v.pause();
+  });
+}, { threshold: 0.35 });
+document.querySelectorAll("video.clip").forEach(v => vio.observe(v));
 
-(function(){
-  let a=null, k=null;
-  try{ a=localStorage.getItem('atreus_accent'); k=localStorage.getItem('atreus_skin'); }catch(e){}
-  if(a){ const d=dots.filter(function(x){return (x.style.getPropertyValue('--d')||'').trim()===a;})[0]; if(d) d.click(); }
-  if(k){ const i=SKIN_ORDER.indexOf(k); if(i>=0 && thms[i]) thms[i].click(); }
-})();
+/* ---- Entrada suave de cada bloque al hacer scroll ---- */
+const rio = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("in"); rio.unobserve(e.target); }
+}), { threshold: 0.15 });
+document.querySelectorAll(".ch-copy, .ch-media, .pro-head, .pro-grid, .custom-head, .pickers, .pv-list, .final h2")
+  .forEach(el => { el.classList.add("rv"); rio.observe(el); });
 
+/* ---- Tema y acento: las paletas reales de la app (src/lib/theme.ts). ---- */
+const SKINS = {
+  dark:     ["#000000", "#17171D", "#1E1E25", "#FFFFFF", "#A6A6AE", "#87878F", "rgba(255,255,255,.09)"],
+  light:    ["#F2F2F7", "#FFFFFF", "#EDEDF2", "#000000", "#6C6C70", "#8E8E93", "rgba(0,0,0,.10)"],
+  mist:     ["#E9EEF6", "#FFFFFF", "#DCE4F0", "#0F1926", "#55637A", "#808DA3", "rgba(23,42,77,.10)"],
+  midnight: ["#070B14", "#0E1424", "#131B2E", "#FFFFFF", "#A9B2C7", "#7E879C", "rgba(255,255,255,.08)"],
+  graphite: ["#14110E", "#1E1A16", "#24201B", "#FBF7F0", "#B4ABA0", "#8C8478", "rgba(255,255,255,.07)"],
+  sepia:    ["#F3EBDD", "#FBF5EA", "#EBE0CE", "#2A2016", "#6B5D49", "#938674", "rgba(60,40,10,.12)"],
+  forest:   ["#050F0A", "#0F1D16", "#16261D", "#F1FAF4", "#A3BCAD", "#7B9284", "rgba(255,255,255,.08)"],
+  plum:     ["#0D0714", "#191022", "#20152B", "#F7F2FB", "#B6A6C6", "#8B7C9B", "rgba(255,255,255,.08)"],
+};
+const VARS = ["--bg", "--surface", "--raised", "--text", "--text-2", "--text-3", "--line"];
+
+function pick(list, btn) { list.forEach(b => b.classList.toggle("sel", b === btn)); }
+const accents = [...document.querySelectorAll("#accents button")];
+accents.forEach(b => b.addEventListener("click", () => {
+  root.style.setProperty("--accent", b.style.getPropertyValue("--c"));
+  pick(accents, b);
+}));
+const themes = [...document.querySelectorAll("#themes button")];
+themes.forEach(b => b.addEventListener("click", () => {
+  SKINS[b.dataset.skin].forEach((v, i) => root.style.setProperty(VARS[i], v));
+  pick(themes, b);
+}));
+
+/* ---- Idioma inicial: el guardado, si no el del navegador. ---- */
+let saved = null;
+try { saved = localStorage.getItem("atreus_lang"); } catch (e) {}
+setLang(saved || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en"), false);
