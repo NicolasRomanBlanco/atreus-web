@@ -8,7 +8,7 @@ const ES = {
   hero_sub: "Apunta cada serie en dos toques. Atreus recuerda lo que hiciste la última vez, te propone el siguiente peso y te enseña si el bloque está funcionando.",
   get_on: "Disponible en", dl_on: "Descárgala en la",
   free: "Gratis. Pro es opcional.",
-  f_ex: "ejercicios con guía de técnica", f_prog: "programas listos para usar", f_off: "Funciona sin conexión", f_units: "kg o lb", f_lang: "Español e inglés",
+  f_ex: "ejercicios con vídeo 3D y guía", f_prog: "programas listos para usar", f_off: "Funciona sin conexión", f_units: "kg o lb", f_lang: "Español e inglés",
 
   c1_eye: "En el gimnasio", c1_h: "Dos toques por serie.",
   c1_p: "Peso, repeticiones y esfuerzo en una sola fila, con lo que hiciste la sesión anterior al lado. El temporizador de descanso, la calculadora de discos y las series de calentamiento están en la misma pantalla.",
@@ -17,11 +17,17 @@ const ES = {
   c1_3k: "RIR o RPE.", c1_3: "Tú eliges cómo medir el esfuerzo.",
   c1_4k: "Notas por ejercicio.", c1_4: "Para la altura del asiento que siempre se te olvida.",
 
+  cr_eye: "Tu rutina", cr_h: "¿Sin rutina? Contesta cuatro preguntas.",
+  cr_p: "Cuántos días entrenas, qué material tienes, qué experiencia llevas y a qué músculos quieres dar prioridad. Atreus te propone una semana y cambias lo que quieras antes de guardarla.",
+  cr_1k: "Equilibrio de la rutina.", cr_1: "Mira a qué músculos les faltan series y a cuáles les sobran, y cámbialo ahí mismo.",
+  cr_2k: "11 programas.", cr_2: "Para 3, 4 o 5 días a la semana.",
+  cr_3k: "Busca con tus palabras.", cr_3: "Escribe «levantar los brazos a los lados» y te encuentra el ejercicio.",
+
   c2_eye: "El bloque", c2_h: "Un plan que lee tus números.",
   c2_p: "Bloques de fuerza o de hipertrofia con semanas de carga, intensificación y descarga. Cada serie llega con un peso y un rango de repeticiones sugeridos, según tus últimas sesiones y el esfuerzo que marcaste.",
   c2_1k: "Check-in diario.", c2_1: "Dile cómo has dormido y cómo tienes las agujetas. La sesión se ajusta.",
   c2_2k: "Salta un día.", c2_2: "Tu historial y tus estadísticas no se ensucian.",
-  c2_3k: "11 programas.", c2_3: "Para 3, 4 o 5 días a la semana.",
+  c2_3k: "¿Te molesta algo?", c2_3: "Marca la zona y la sesión te avisa de qué ejercicios la cargan.",
   c2_4k: "O sin plan.", c2_4: "El modo libre va rotando tus propias rutinas.",
 
   c3_eye: "Progreso", c3_h: "¿Ha funcionado el bloque? Mira los números.",
@@ -32,7 +38,7 @@ const ES = {
   c3_4k: "Compara dos bloques", c3_4: "uno al lado del otro.",
 
   c4_eye: "Técnica", c4_h: "Aprende el gesto, no solo la carga.",
-  c4_p: "Los 167 ejercicios traen su guía: músculos implicados, colocación, ejecución, agarre, respiración y errores frecuentes. Y un glosario para cuando alguien en el gimnasio dice «serie efectiva».",
+  c4_p: "Los 175 ejercicios traen un vídeo 3D y su guía: músculos implicados, colocación, ejecución, agarre, respiración y errores frecuentes. Y un glosario para cuando alguien en el gimnasio dice «serie efectiva».",
 
   c5_eye: "Comunidad", c5_h: "Un rango de fuerza según tu peso corporal.",
   c5_p: "Seis rangos por grupo muscular y uno global, con la misma escala para todos. Añade amigos, compara rangos con tu círculo y comparte rutinas con un enlace.",
@@ -48,17 +54,17 @@ const ES = {
   pro_price: "Suscripción mensual. Se renueva sola y la puedes cancelar cuando quieras desde tu tienda de aplicaciones.",
 
   cu_eye: "Tus colores", cu_h: "Hazla tuya.",
-  cu_p: "Elige un acento y un tema aquí abajo y la página cambia contigo. Son las mismas paletas de la app. Cuatro acentos y tres temas son gratis. El resto vienen con Pro, junto con siete iconos de app.",
+  cu_p: "Elige un acento y un tema aquí abajo y la página cambia contigo. Son las mismas paletas de la app. Cuatro acentos y tres temas son gratis. El resto vienen con Pro, junto con otros seis iconos de app.",
   cu_acc: "Acento", cu_th: "Tema",
   th_dark: "Oscuro", th_light: "Claro", th_mist: "Niebla", th_mid: "Medianoche", th_graph: "Grafito", th_sepia: "Sepia", th_forest: "Bosque", th_plum: "Ciruela",
 
-  pv_eye: "Privacidad", pv_h: "Tus datos se quedan en tu móvil.",
-  pv1k: "Funciona sin conexión", pv1: "Todo se guarda en el teléfono y se sincroniza cuando hay conexión.",
+  pv_eye: "Privacidad", pv_h: "Tus datos, en tu móvil.",
+  pv1k: "Funciona sin conexión", pv1: "Todo se guarda en el teléfono y se sincroniza con tu cuenta cuando hay conexión.",
   pv2k: "Copia y exportación", pv2: "Copia en la nube, restauración y exportación a CSV para cuando quieras irte.",
   pv3k: "¿Vienes de otra app?", pv3: "Importa tu historial desde un CSV de Strong, Hevy o FitNotes.",
   pv4k: "Widget y apps de salud", pv4: "Widget en la pantalla de inicio, Health Connect en Android y Salud en iPhone.",
   pv5k: "Seguimiento corporal", pv5: "Peso, medidas con cinta y fotos de progreso. Las fotos no salen de tu móvil.",
-  pv6k: "Peso corporal y sexo", pv6: "Se usan para calcular tu rango y se quedan en el dispositivo.",
+  pv6k: "Peso corporal y sexo", pv6: "Se usan para calcular tu rango. Tu peso solo lo ves tú, y tu sexo no sale del móvil.",
 
   fin_a: "Empieza en", fin_b: "tu próxima sesión.",
   fin_p: "Gratis para empezar. Tu registro vive en tu móvil desde la primera serie.",
@@ -66,13 +72,14 @@ const ES = {
   disc: "Atreus ofrece orientación de entrenamiento, no consejo médico. Consulta con un profesional antes de empezar un programa.",
 
   // Textos alternativos de vídeos y capturas (aria-label y alt).
-  v_sesion: "Series de sentadilla apuntadas en Atreus: peso sugerido, un récord nuevo y el resto de series en dos toques",
+  v_sesion: "Series de peso muerto apuntadas en Atreus: peso sugerido, un récord nuevo y la siguiente serie en dos toques",
   v_informe: "Informe del bloque: 20 de 20 sesiones, la sentadilla sube un 17,4 % y los récords conseguidos",
-  v_guia: "Guía de la sentadilla trasera con barra: músculos, agarre, preparación, ejecución y errores comunes",
+  v_guia: "Guía de la sentadilla trasera con barra: el vídeo 3D del movimiento, con los músculos que trabajan en verde",
   v_rango: "Rango de fuerza: Vigor en global y un rango para cada grupo muscular",
   v_coach: "Analizar este ejercicio: el Coach IA repasa tu sentadilla y propone la próxima sesión",
   v_apariencia: "Ajustes de apariencia de la app: cambio de color de acento y de tema",
-  a_train: "Tres series de sentadilla apuntadas; la primera, marcada como récord",
+  a_train: "Dos series de peso muerto apuntadas; la primera, marcada como récord",
+  a_routine: "Las cuatro preguntas para proponerte una rutina: días, material, experiencia y músculos con prioridad",
   a_block: "Pantalla de entreno con el bloque activo y las sesiones de la semana",
 };
 
@@ -160,6 +167,8 @@ themes.forEach(b => b.addEventListener("click", () => {
   SKINS[b.dataset.skin].forEach((v, i) => root.style.setProperty(VARS[i], v));
   pick(themes, b);
 }));
+
+document.getElementById("year").textContent = new Date().getFullYear();
 
 /* ---- Idioma inicial: el guardado, si no el del navegador. ---- */
 let saved = null;

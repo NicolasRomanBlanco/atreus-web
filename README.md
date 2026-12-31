@@ -1,8 +1,8 @@
 # Atreus — landing
 
-Web pública de **Atreus**, la app de registro de entrenamiento para Android (y pronto iOS).
+Web pública de **Atreus**, la app de registro de entrenamiento para iPhone y Android.
 
-**https://nicolasromanblanco.github.io/atreus-web/**
+**https://atreus.fit**
 
 - Bilingüe ES/EN con conmutador en la cabecera.
 - La fuente de verdad de estos ficheros vive en el repo privado de la app (`docs/web/`);

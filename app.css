@@ -75,7 +75,7 @@ h3 { font-size: 22px; font-weight: 700; letter-spacing: 0; }
 /* Los vídeos tienen fondo negro OLED. Sobre negro el borde redondo no se ve; sobre la banda Pro o un
    tema claro el vídeo se lee como una tarjeta oscura a propósito, no como un hueco. */
 video.clip { background: #000; border-radius: 28px; }
-.facts { display: flex; flex-wrap: wrap; gap: 10px 36px; margin-top: 48px; padding: 26px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 15px; color: var(--text-2); }
+.facts { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 36px; margin-top: 48px; padding: 26px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 15px; color: var(--text-2); }
 .facts b { font-family: var(--display); font-weight: 700; font-size: 22px; color: var(--text); margin-right: 4px; }
 
 /* ---------- Capítulos ---------- */
